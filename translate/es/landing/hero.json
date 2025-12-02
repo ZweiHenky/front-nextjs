@@ -1,0 +1,21 @@
+{
+    "title": "Conectamos a tu empresa con el mejor talento tecnológico de México y LATAM",
+    "subtitle": "Accede a profesionales bilingües, validados técnica y culturalmente, con la experiencia y seniority que tu equipo de ingeniería necesita.",
+    "buttonFree": "Comenzar gratis",
+    "buttonCall": "Agendar una llamada",
+    "cards":[
+        {
+            "title": "Staffing y Equipos Dedicados",
+            "subtitle": "Construye y gestiona equipos tech nearshore con soporte integral en toda LATAM."
+        },
+        {
+            "title": "Contratación Asistida",
+            "subtitle": "Reclutamiento tech especializado con validación técnica, de inglés y cultural."
+        },
+        {
+            "title": "Impulsa tu equipo de TI",
+            "subtitle": "Publica, filtra y conecta con talento tech validado con IA en toda LATAM."
+        }
+    ],
+    "titleCarousel": "Empresas que crecen con Azkait"
+}

@@ -1,0 +1,29 @@
+{
+    "title": "Encuentra a tu candidato ideal con el motor AI de Azkait",
+    "filter": {
+        "title": "Filtros",
+        "fields": {
+            "skills":{
+                "title": "Habilidades",
+                "placeholder": "Escribe una habilidad…",
+                "button": "Agregar"
+            },
+            "experience":{
+                "title": "Experiencia"
+            }
+        },
+        "buttonClear": "Limpiar filtros",
+        "buttonSearch": "Mostrar candidatos"
+    },
+
+    "tip":{
+        "title": "Tip",
+        "message": "Para obtener resultados más precisos, añade una habilidad en los filtros"
+    },
+    "messageVoid": "Agrega filtros para buscar candidatos recomendados",
+    "messageLoading": "Buscando candidatos...",
+    "buttonSee": "Ver perfil",
+    "buttonNext": "Siguiente",
+    "buttonPrevious": "Anterior",
+    "foundCandidates": "Candidatos encontrados"
+}

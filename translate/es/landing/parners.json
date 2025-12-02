@@ -1,0 +1,53 @@
+{
+    "successStories": [
+      {
+        "company": "La Comer",
+        "sector": "Retail",
+        "title": "Digitalización del retail con Staff Augmentation",
+        "challenge": "Acelerar la digitalización y la migración tecnológica de sus sistemas.",
+        "solution": "Implementación de un modelo de Staff Augmentation para proyectos de desarrollo en Java, Python y .NET, proporcionando talento validado listo para integrarse.",
+        "results": [
+          "El tiempo de desarrollo se redujo en un 50%.",
+          "Mayor eficiencia en la entrega de proyectos de TI.",
+          "Innovación continua respaldada por talento validado."
+        ]
+      },
+      {
+        "company": "Oracle",
+        "sector": "Tecnología",
+        "title": "Optimización y agilidad en proyectos remotos con Staffing especializado",
+        "challenge": "Incrementar la eficiencia en la entrega de proyectos críticos, habilitar la escalabilidad técnica y reforzar el equipo con perfiles altamente especializados.",
+        "solution": "Implementación de un equipo especializado mediante Staffing, con cobertura LATAM para perfiles como Cloud, Java, QA Automation, Consultoría Funcional, Soporte Técnico y Administración de Sistemas. Coordinación de selección, referencias, contrato y operación.",
+        "results": [
+          "Mayor agilidad en proyectos remotos y críticos.",
+          "Optimización de procesos técnicos y reducción de cuellos de botella.",
+          "Continuidad operativa con cobertura total en LATAM."
+        ]
+      },
+      {
+        "company": "Ferromex",
+        "sector": "Transporte",
+        "title": "Transformación digital mediante Staffing especializado",
+        "challenge": "Reforzar su equipo IT global con talento especializado en sistemas AS/400 (IBM i) y garantizar continuidad operativa en aplicaciones críticas.",
+        "solution": "Implementación de un proceso de Staffing con perfiles híbridos (Desarrollo / Administración) en LATAM. Gestión completa del reclutamiento, validación y asignación del perfil.",
+        "results": [
+          "Perfil asignado en menos de 3 semanas.",
+          "Cobertura completa de soporte y desarrollo para IBM i.",
+          "Continuidad operativa en sistemas críticos."
+        ]
+      },
+      {
+        "company": "Tata Consultancy Services",
+        "sector": "Consultoría TI",
+        "title": "Headhunting especializado para desarrollo de software",
+        "challenge": "Encontrar y seleccionar talento altamente especializado para proyectos con Santander, MetLife y HSBC, con entregas rápidas y perfiles validados técnicamente.",
+        "solution": "Proceso completo de Headhunting para perfiles de desarrollo, QA y producto: Java, Vue, Angular, iOS/Android, QA Automation, Fullstack JavaScript, Scrum Master y Product Owner.",
+        "results": [
+          "Más de 30 posiciones cubiertas en los primeros meses.",
+          "Reducción del 40% en tiempos de contratación.",
+          "100% de satisfacción por parte de TCS en calidad y servicio.",
+          "Mejor alineación técnica y cultural entre equipos remotos."
+        ]
+      }
+    ]
+  }

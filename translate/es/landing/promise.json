@@ -1,0 +1,32 @@
+{
+    "title": "Dos modelos, una sola promesa",
+    "description": "Talento validado, entrega rápida y soporte real",
+    "staffing": {
+        "title": "Staffing & Equipos Dedicados",
+        "description": "Escala tus proyectos con equipos tech de México y LATAM, de forma rápida y eficiente.",
+        "subtitle": "Ideal si:",
+        "textSub": "Necesitas que Azkait gestione todo: contratación, payroll y soporte operativo del equipo.",
+        "includesTitle": "Incluye:",
+        "includes": [
+            "Selección completa y administración",
+            "Legal y operativo en LATAM",
+            "Seguimiento técnico y humano continuo",
+            "Flexibilidad y continuidad garantizada"
+        ],
+        "button": "Pruébalo ahora"
+    },
+    "assistHiring": {
+        "title": "Assist Hiring",
+        "description": "Contrata talento tech validado de México y LATAM en cuestión de días, con nosotros como tu socio estratégico.",
+        "subtitle": "Ideal si:",
+        "textSub": "Necesitas cubrir posiciones específicas con perfiles listos para integrarse de inmediato.",
+        "includesTitle": "Incluye:",
+        "includes": [
+            "Terna validada en 72 horas ",
+            "Evaluación técnica, cultural y de idioma",
+            "Acompañamiento durante todo el proceso de contratación ",
+            "Garantía post-contratación"   
+        ],
+        "button": "Comienza ahora "
+    }
+}

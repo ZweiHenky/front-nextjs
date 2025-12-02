@@ -1,0 +1,16 @@
+{
+    "title": "Candidatos Recomendados por IA",
+    "tip": {
+        "title": "No tienes vacantes publicadas",
+        "message": "Publica una vacante para comenzar a recibir candidatos recomendados por IA."
+    },
+    "moreCandidates": {
+        "title": "¿Necesitas más candidatos?",
+        "message": "La IA puede encontrar más perfiles que coincidan con tus requisitos."
+    },
+    "buttonSee": "Ver perfil",
+    "buttonNext": "Siguiente",
+    "buttonPrevious": "Anterior",
+    "voidCandidates": "No hay candidatos para las skills seleccionadas",
+    "messageLoading": "Cargando candidatos..."
+}

@@ -1,0 +1,50 @@
+{
+    "title":"Results that Transform Tech Hiring",
+    "description":"Metrics that show our commitment to quality, precision and reliability.",
+    "data": [
+    {
+        "id": 1,
+        "emoji": "📊",
+        "metric": "+100K",
+        "title": "Perfiles de Talento Activos",
+        "description": "El pool de talento tecnológico más robusto de LATAM, validado por stack, seniority y nivel de inglés",
+        "gradientFrom": "from-[#FF7A00]/30",
+        "gradientTo": "to-blue-400/30",
+        "topGlow": "bg-[#FF7A00]/20",
+        "bottomGlow": "bg-blue-400/20"
+    },
+    {
+        "id": 2,
+        "emoji": "🎯",
+        "metric": "90%",
+        "title": "Match Validado",
+        "description": "Cada candidato pasa por una validación técnica, cultural y de idioma antes de ser presentado.",
+        "gradientFrom": "from-blue-400/30",
+        "gradientTo": "to-cyan-400/30",
+        "topGlow": "bg-blue-400/20",
+        "bottomGlow": "bg-cyan-400/20"
+    },
+    {
+        "id": 3,
+        "emoji": "⚡",
+        "metric": "85%",
+        "title": "Menos Tiempo de Screening",
+        "description": "Nuestra IA realiza el primer filtro; los reclutadores expertos confirman habilidades técnicas y humanas.",
+        "gradientFrom": "from-cyan-400/30",
+        "gradientTo": "to-blue-500/30",
+        "topGlow": "bg-cyan-400/20",
+        "bottomGlow": "bg-blue-500/20"
+    },
+    {
+        "id": 4,
+        "emoji": "🚀",
+        "metric": "72h ",
+        "title": "para recibir tu terna inicial",
+        "description": "Perfiles listos para entrevista en menos de tres días, manteniendo tu roadmap en marcha.",
+        "gradientFrom": "from-blue-500/30",
+        "gradientTo": "to-[#FF7A00]/30",
+        "topGlow": "bg-blue-500/20",
+        "bottomGlow": "bg-[#FF7A00]/20"
+    }
+    ]
+} 

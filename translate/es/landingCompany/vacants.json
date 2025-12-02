@@ -1,0 +1,17 @@
+{
+    "title": "Vacante creada exitosamente",
+    "tabs":{
+        "active": "Activas",
+        "review": "En revision"
+    },
+    "messageVoidReview": "No hay vacantes en revision",
+    "messageVoidActive": "No hay vacantes activas",
+    "messageLoading": "Cargando vacantes...",
+    "location":"Ubicación",
+    "salary":"Salario",
+    "status":"Publicado",
+    "expire":"Expira",
+    "numCandidate":"Candidatos inscritos",
+    "slots":"slots",
+    "buttonPipeline":"Ver Pipeline"
+}

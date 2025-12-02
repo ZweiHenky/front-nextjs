@@ -1,0 +1,26 @@
+{
+    "companyChoose": [
+        {
+            "title": "IA + Validación Experta",
+            "description": "Nuestra IA identifica a los mejores ingenieros de LATAM según stack, seniority y nivel de inglés, mientras nuestros reclutadores especializados validan habilidades técnicas, soft skills y fit cultural."
+        },
+        {
+            "title": "Talento validado en 72 horas",
+            "description": "Recibe una terna curada, bilingüe y lista para entrevista en menos de tres días."
+        },
+        {
+            "title": "Reclutamiento Tech Especializado",
+            "description": "Cada proceso es liderado por reclutadores que entienden entornos de ingeniería, arquitecturas, roles técnicos y metodologías modernas."
+        },
+        {
+            "title": "Escala tu equipo conforme tus necesidades evolucionen",
+            "description": "Aumenta o reduce capacidad técnica cuando tu operación lo requiera. Desde una posición clave hasta equipos completos nearshore. "
+        }
+    ],
+    "title": "Por qué las empresas líderes eligen Azkait",
+    "description": "Tecnología, experiencia humana y un proceso diseñado para contratar con precisión y confianza.",
+    "rightCard":{
+        "title": "+100k perfiles activos",
+        "subtitle": "72h Entrega de candidatos"
+    }
+}

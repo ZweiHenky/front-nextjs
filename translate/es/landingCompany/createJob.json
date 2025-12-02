@@ -1,0 +1,172 @@
+{
+    "title": "Crear Nueva Vacante",
+    "subtitle": "Completa la información para publicar una nueva oportunidad laboral",
+    "basicInfo": {
+        "title": "Información Básica",
+        "subtitle": "Use títulos de trabajo comunes. Anuncie un trabajo a la vez, por ejemplo: “programador”, no “programadores”.",
+        "fields":{
+            "titleProfesion":{
+                "label": "Título Profesional",
+                "placeholder": "Titulo"
+            },
+            "departments":{
+                "label": "Departamento",
+                "placeholder": "Departamento"
+            },
+            "profile":{
+                "label": "Perfil",
+                "placeholder": "Selecciona un departamento primero"
+            },
+            "experience":{
+                "label": "Años de Experiencia",
+                "placeholder": "2 - 3 años"
+            },
+            "skills":{
+                "label": "Habilidades",
+                "placeholder": "Buscar o crear aptitudes…"
+            },
+            "requirements":{
+                "label": "Requisitos (mínimo de 100 caracteres)",
+                "placeholder": "Describe los requisitos del puesto…",
+                "messageError": "La descripción debe tener al menos 100 caracteres. Actualmente tiene "
+            },
+            "description":{
+                "label": "Descripción (mínimo de 100 caracteres)",
+                "placeholder": "Describe los requisitos del puesto…",
+                "messageError": "La descripción debe tener al menos 100 caracteres. Actualmente tiene "
+            },
+            "numberVacants":{
+                "label": "Nº de vacantes",
+                "placeholder": "0"
+            },
+            "education":{
+                "label": "Educación mínima",
+                "placeholder": "Selecciona una educacion"
+            }
+        }  
+    },
+    "location":{
+        "title": " Ubicación y modalidad",
+        "description": " Establece el lugar de trabajo y la modalidad. Después podrás configurar la visibilidad y precisión de la ubicación.",
+        "fields":{
+            "country":{
+                "label": "Pais",
+                "placeholder": "Selecciona un pais"
+            },
+            "state":{
+                "label": "Estado",
+                "placeholder": "Ingrese un estado"
+            },
+            "city":{
+                "label": "Ciudad",
+                "placeholder": "Ingrese una ciudad"
+            },
+            "postalCode":{
+                "label": "Código postal",
+                "placeholder": "Ingrese un codigo postal"
+            },
+            "address":{
+                "label": "Dirección",
+                "placeholder": "Ingrese una dirección"
+            }
+        }        
+    },
+    "modality":{
+        "fields":{
+            "label": "Modalidad de trabajo",
+            "options":{
+                "onSite":"Presencial",
+                "remote":"Remoto",
+                "hybrid":"Híbrido"
+            }
+        }        
+    },
+    "contract":{
+        "title": "Contrato",
+        "description": "Especifica el tipo de contrato y el rango de salario. No es necesario que el salario sea público en la oferta, podrás configurar la visibilidad.",
+        "fields":{
+            "day":{
+                "label": "Tipo de jornada",
+                "placeholder": "Seleccione un tipo de jornada",
+                "options":{
+                    "fullTime":"Tiempo completo",
+                    "partTime":"Tiempo parcial",
+                    "hourly":"Por hora"
+                }
+            },
+            "type":{
+                "label": "Tipo de contrato",
+                "placeholder": "Seleccione un tipo de contrato",
+                "options":{
+                    "contract_for_training":"Contrato para Formación en Alternancia",
+                    "temporary_contract":"Contrato Temporal",
+                    "unlimited_contract":"Contrato Indefinido",
+                    "fixed_discontinuous_contract":"Contrato Fijo Discontinuo",
+                    "practice_agreement":"Convenio de Prácticas",
+                    "freelance":"Freelance"
+                }
+            },
+            "salaryCurrency":{
+                "label": "Moneda de salario",
+                "placeholder": "Ingrese un salario",
+                "options":{
+                    "MXN":"Pesos Mexicanos",
+                    "USD":"Dolares",
+                    "EUR":"Euros"
+                }
+            },
+            "periodicity":{
+                "label": "Periodicidad",
+                "placeholder": "Seleccione una periodicidad",
+                "options":{
+                    "hourly":"Por hora",
+                    "daily":"Diario",
+                    "weekly":"Semanal",
+                    "monthly":"Mensual",
+                    "yearly":"Anual"
+                }
+            },
+            "salaryMin":{
+                "label": "Salario minimo",
+                "placeholder": "Ingrese un salario minimo"
+            },
+            "salaryMax":{
+                "label": "Salario maximo",
+                "placeholder": "Ingrese un salario maximo",
+                "messageError": "El salario maximo debe ser mayor que el salario minimo"
+            }
+        }        
+    },
+    "approvalProcess": {
+        "title": "Aviso",
+        "subtitle": "Proceso de aprobación",
+        "description": "Tu vacante será revisada por nuestro equipo antes de ser publicada. Este proceso tomar 24 horas."
+    },
+    "noVacantModal": {
+        "title": "¡No puedes publicar más vacantes!",
+        "subtitle": "Haz excedido tu número máximo de publicaciones",
+        "description": "Para obtener más vacantes, contacta a nuestro equipo de soporte.",
+        "textButton": "Nuestro equipo se encargará de asesorarte",
+        "button": "Contáctanos Aquí"
+    },
+    "successModal": {
+        "title": "¡Buenas noticias!",
+        "subtitle": "Tu oferta está en proceso de aprobación",
+        "description": "Cuando se apruebe, podrás atraer talento Elite con una de estas opciones para llenar tu pipeline:",
+        "options": {
+            "option1": {
+                "title": "Haz Match con AI",
+                "description": "Nuestro algoritmo te conecta automáticamente con candidatos que encajan perfectamente con tu oferta."
+            },
+            "option2": {
+                "title": "Busca candidatos manualmente",
+                "description": "Explora nuestra base de talentos con filtros por habilidades, experiencia y disponibilidad para encontrar candidatos ideales."
+            },
+            "option3": {
+                "title": "Recibe postulantes",
+                "description": "Comparte tu oferta en redes sociales para recibir aplicaciones directas de candidatos interesados en tu oferta."
+            }
+        }
+    },
+    "button": "Publicar"    
+}

@@ -1,0 +1,55 @@
+{
+    "title": "Bienvenido",
+    "subtitle": "En Azkait te ayudamos a reducir tu tiempo de contratación: Conecta con el mejor talento tech y digital en minutos",
+    "button": "Publica una oferta y recibe talentos",
+    "button2": "Cotiza nuestros servicios de reclutamiento",
+    "tagExpectation": "Expectativa salarial",
+    "tagLevel": "Nivel de inglés",
+    "cards": [
+        {
+            "name": "Carlos Ruiz",
+            "title": "DevOps Engineer",
+            "experience": "7 años de experiencia",
+            "state": "Disponible",
+            "skills": ["Docker 98/100", "Kubernetes 92/100", "AWS 96/100", "Terraform 88/100"],
+            "expectation": "3500 - 4500 USD",
+            "level": "Nativo"
+        },
+        {
+            "name": "María García",
+            "title": "UI/UX Designer",
+            "experience": "4 años de experiencia",
+            "state": "Disponible",
+            "skills": ["Figma 100/100", "Adobe XD 95/100", "Sketch 90/100", "Prototyping 93/100"],
+            "expectation": "2000 - 2800 USD",
+            "level": "Intermedio"
+        },
+        {
+            "name": "Juan Silva",
+            "title": "Frontend Developer",
+            "experience": "6 años de experiencia",
+            "state": "Aplicó",
+            "skills": ["Python 97/100", "SQL 94/100", "TensorFlow 89/100", "Machine Learning 91/100"],
+            "expectation": "4000 - 5500 USD",
+            "level": "Avanzado"
+        },
+        {
+            "name": "Laura Rodríguez",
+            "title": "Mobile Developer",
+            "experience": "3 años de experiencia",
+            "state": "Disponible",
+            "skills": ["React Native 95/100", "Swift 92/100", "Flutter 88/100", "Kotlin 87/100"],
+            "expectation": "2800 - 3800 USD",
+            "level": "Intermedio"
+        },
+        {
+            "name": "Ana Martínez",
+            "title": "Full Stack Developer",
+            "experience": "5 años de experiencia",
+            "state": "Aplicó",
+            "skills": ["React 100/100", "Node.js 95/100", "MongoDB 90/100", "AWS 85/100"],
+            "expectation": "2500 - 3000 USD",
+            "level": "Avanzado"
+        }
+    ]
+}
